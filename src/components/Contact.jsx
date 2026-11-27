@@ -13,6 +13,11 @@ const socials = [
     icon: "/icons/linkedin.svg",
   },
   {
+    name: "WhatsApp",
+    url: "https://wa.me/2347068885366?text=Hi%20Michael%2C%20I%20saw%20your%20portfolio",
+    icon: "/icons/whatsapp.svg",
+  },
+  {
     name: "Instagram",
     url: "https://www.instagram.com/michaell.ben?stkn=YTljNjV3N2NmOHoy&utm_source=qr",
     icon: "/icons/instagram.svg",
