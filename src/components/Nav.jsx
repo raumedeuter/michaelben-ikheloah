@@ -10,7 +10,7 @@ const links = [
 
 const socialLinks = [
   { name: "Twitter", url: "https://x.com/raumedeuter?s=11" }, // fill in your real handle
-  { name: "Instagram", url: "https://instagram.com/YOUR_HANDLE" },
+  { name: "Instagram", url: "https://www.instagram.com/michaell.ben?stkn=YTljNjV3N2NmOHoy&utm_source=qr" },
   {
     name: "LinkedIn",
     url: "http://www.linkedin.com/in/michael-ben-ikheloah-a3324b2a7",
